@@ -1,0 +1,18 @@
+{
+  "name": "tarjamat",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Arabic-first real-time game translation companion",
+  "workspaces": [
+    "apps/web"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace @tarjamat/web",
+    "build": "npm run build --workspace @tarjamat/web",
+    "preview": "npm run preview --workspace @tarjamat/web",
+    "typecheck": "npm run typecheck --workspace @tarjamat/web"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}
